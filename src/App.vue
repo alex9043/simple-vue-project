@@ -1,25 +1,15 @@
 <script setup>
-const a = 10
-let b = 'Привет'
-let x = true
-let d = {
-  a: 1,
-}
-let e = "<a href='/'>link</a>"
-const color = 'red'
+const number = 5
+const ok = true
+const message = 'Test message a a a a'
 </script>
 
 <template>
-  <header>{{ a }}</header>
-  <main>{{ b }}</main>
-  <div>{{ c }}</div>
-  <div v-bind:class="color">{{ x }}</div>
-  <div v-html="e"></div>
-  <footer>{{ d.a }}</footer>
+  <div>{{ number + 1 }}</div>
+
+  <div>{{ ok ? 'YES' : 'NO' }}</div>
+
+  <div>{{ message.split('').reverse().join('') }}</div>
 </template>
 
-<style scoped>
-.red {
-  color: red;
-}
-</style>
+<style scoped></style>
